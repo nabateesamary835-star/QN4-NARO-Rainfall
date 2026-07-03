@@ -1,0 +1,89 @@
+==============================================================
+  Immy — NARO Rainfall Analysis
+==============================================================
+
+>>> Part (a): For Loop vs While Loop ---
+
+>>> Using a FOR loop to generate 30-day readings:
+   Generated 30 readings with for loop.
+
+>>> Using a WHILE loop to generate 30-day readings:
+   Generated 30 readings with while loop.
+
+>>> Key Difference:
+   FOR loop: Best when the number of iterations is known (fixed count).
+   WHILE loop: Best when the termination condition depends on a runtime value.
+
+>>> Part (b): Single-Dimensional vs Multi-Dimensional Arrays ---
+
+>>> Single-dimensional array: int[] dailyRainfall = new int[30];
+   Stores 30 daily readings for one sensor in one month.
+
+>>> Multi-dimensional array: int[][] monthlyRainfall = new int[12][30];
+   Rows = months (0-11), Columns = days (0-29).
+   Useful when tracking rainfall across multiple months or multiple sensors.
+
+>>> Part (c): Analyze the Given Code ---
+
+>>> Code:
+   int[] r = {12, 5, 20, 8, 15};
+   int t = 0;
+   for (int i = 0; i < r.length; i++) {
+       if (r[i] > 10) t += r[i];
+   }
+   System.out.println(t);
+
+>>> Step-by-step trace:
+   r[0]=12 > 10 => t = 0 + 12 = 12
+   r[1]=5  <= 10 => skip
+   r[2]=20 > 10 => t = 12 + 20 = 32
+   r[3]=8  <= 10 => skip
+   r[4]=15 > 10 => t = 32 + 15 = 47
+
+>>> Output: 47
+
+>>> Part (d): 30-Day Rainfall Analysis ---
+
+>>> Daily Rainfall Readings (mm):
+   Day  1:  12 mm
+   Day  2:  31 mm
+   Day  3:  33 mm
+   Day  4:  47 mm
+   Day  5:  17 mm
+   Day  6:   2 mm
+   Day  7:   7 mm
+   Day  8:  24 mm
+   Day  9:  21 mm
+   Day 10:   4 mm
+   Day 11:  39 mm
+   Day 12:   8 mm
+   Day 13:   6 mm
+   Day 14:  60 mm
+   Day 15:  47 mm
+   Day 16:   7 mm
+   Day 17:  36 mm
+   Day 18:  54 mm
+   Day 19:  56 mm
+   Day 20:  41 mm
+   Day 21:  15 mm
+   Day 22:  37 mm
+   Day 23:   4 mm
+   Day 24:  24 mm
+   Day 25:  22 mm
+   Day 26:  19 mm
+   Day 27:  33 mm
+   Day 28:  25 mm
+   Day 29:  12 mm
+   Day 30:  14 mm
+
+>>> Total Monthly Rainfall : 757 mm
+>>> Average Daily Rainfall : 25.23 mm
+
+>>> Wet Days (> 30 mm)    : 12 days
+
+>>> Month Classification  : FLOOD-RISK
+   (Dry: total <= 300 | Normal: 300-600 | Flood-risk: >= 600)
+
+==============================================================
+  End of NARO Rainfall Analysis
+==============================================================
